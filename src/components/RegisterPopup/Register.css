@@ -1,0 +1,82 @@
+.register-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.register-popup-container {
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  width: 400px;
+  max-width: 90%;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.register-popup-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.register-popup-title h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.register-popup-title img {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}
+
+.register-popup-inputs input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.register-popup-container button {
+  width: 100%;
+  padding: 12px;
+  background: #74C0FC;
+  color: #fff;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+
+.register-popup-container button:hover {
+  background: #4dabf7;
+}
+
+.register-popup-container .error {
+  color: red;
+  margin-top: 10px;
+}
+
+.register-popup-container p {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.register-popup-container p span {
+  color: #74C0FC;
+  cursor: pointer;
+  text-decoration: underline;
+}
